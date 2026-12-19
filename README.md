@@ -1,7 +1,26 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Peter Parker
-====================================================================================================================================
+# Tuna Eskan Aytaç
 
-And I've been the one and only Spider-Man for the last 10 years
----------------------------------------------------------------
+Game developer and German–Turkish translator from Türkiye. I build games in Unity and C#, design learning games, and translate and localize from English and German into Turkish.
 
-I'm pretty sure you know the rest. I saved a bunch of people, fell in love, saved the city, and then I saved the city again... and again and again and again. And I, uh... I did this. \[shot of Spidey doing the emo dance from "Spider-Man 3"\] We don't really talk about this. Look, I'm a comic book, I'm a cereal, did a Christmas album. I have an excellent theme song. And a so-so popsicle. I mean, I've looked worse. But after everything, I still love being Spider-Man. I mean, who wouldn't? So no matter how many hits I take, I always find a way to come back. Because the only thing standing between this city and oblivion is me. There's only one Spider-Man. And you're looking at him.
+### What I'm working on
+- Educational game prototypes as a freelance gamification developer
+- A Unity game I'm making with a friend
+- Game localization from English and German into Turkish
+
+### Background
+- Gameplay programmer on a 2D action platformer at Platy Games (2023–2024)
+- Regular game jammer: Global Game Jam 2026, METU GATES Jam 2025, TEDU Jam 2025, NASA Space Apps, HUJAM
+- Wrote and tested problems for HUPROG, Hacettepe University's programming contest
+- BA in German Translation and Interpreting, Hacettepe University
+
+### Tools
+**Games:** Unity (C#), Godot  
+**Code:** C#, .NET, Java (Spring Boot), Kotlin, C, Docker, Git  
+**Localization:** Trados, memoQ, Jira  
+**Home lab:** NixOS, Linux, self-hosting
+
+### Languages
+Turkish (native) · English (C1) · German (B2)
+
+### Find me
+[itch.io](https://xenonfandangon.itch.io) · [LinkedIn](https://www.linkedin.com/in/tunaeskanaytac)
